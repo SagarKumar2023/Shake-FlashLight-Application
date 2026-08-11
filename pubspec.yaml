@@ -40,6 +40,7 @@ dependencies:
   provider: ^6.1.2
   google_fonts:
   shared_preferences:
+  rename: ^3.1.0
 
 dev_dependencies:
   # flutter pub run flutter_launcher_icons
